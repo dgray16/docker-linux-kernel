@@ -1,0 +1,7 @@
+services:
+  linux-builder:
+    container_name: linux-builder
+    build: .
+    volumes:
+      - ./linux-6.18.3:/builder/sources
+    tty: true
